@@ -1,0 +1,6 @@
+{
+  "name": "lds-avisos",
+  "private": true,
+  "description": "LDS (Nodo Sistemas): envía los avisos aunque la app esté cerrada",
+  "dependencies": { "firebase-admin": "^13.0.0" }
+}
